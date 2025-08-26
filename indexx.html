@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error Hnadling</title>
+</head>
+<body bgcolor="#93c791">
+    <h2 style="color: darkgreen ; font-family: sans-serif;"> JS error handling </h2>
+    <p style="color: darkgreen;"> How to Handle error's in Javascirpt. </p>
+    <p id="error_mesg"></p>
+    <script>
+        try {
+            addalert("Hello Everyone!!");
+        }
+        catch (err) {
+            document.getElementById("error_mesg").innerHTML = err.message; // ✅ correct property
+        }
+    </script>
+</body>
+</html>
